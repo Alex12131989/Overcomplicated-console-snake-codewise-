@@ -1,0 +1,1 @@
+I wanted to get "good" at C++ cz it was the hardest subject for me in the college, so here I tryed to make a simple snake game with other unnecessary features to get comfortable with all (yeah, all my s) basic fields of the language
